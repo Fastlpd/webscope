@@ -29,3 +29,9 @@ Palace opening: very young puppy, small body and puppy proportions. Exile: still
 Each illustration prompt includes approved reference IDs, age in timeline, locked complexion and facial traits, wardrobe, location, time/weather, action, expression, composition, lens/framing, lighting, palette and aspect ratio. Use image-reference conditioning where supported. Text-only generic prompts are insufficient for identity-critical shots. Reject faces that materially differ from approved references. Map each illustration to its exact script scene.
 
 Candidate portraits are not canon until creator approval. Approved identity assets cannot be automatically overwritten.
+
+
+## Permanent identity and role-lock implementation
+The detailed production standard is maintained in [PERMANENT_CHARACTER_IDENTITY_ROLE_LOCKS.md](./PERMANENT_CHARACTER_IDENTITY_ROLE_LOCKS.md). That document governs reference asset storage, creator approval, prompt conditioning, screenplay role fidelity, continuity ledgers, and pass/revise/reject review.
+
+Important: the written descriptions above are not proof that permanent face references have been approved. The creator must supply or identify the preferred first-generation images, approve the face/body packages, and store the original reference assets before identity locking can be treated as active.
